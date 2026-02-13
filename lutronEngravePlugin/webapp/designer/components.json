@@ -1,0 +1,15 @@
+{
+	"components": [
+		{
+			"id": "lutronEngravePlugin",
+			"type": "VIEW_PLUGIN",
+			"allowMultipleInstances": false,
+			"name": "lutron.custom.plugin.lutronEngravePlugin.lutronEngravePlugin",
+			"propertyEditor": "lutron.custom.plugin.lutronEngravePlugin.lutronEngravePlugin.builder.PropertyEditor",
+			"i18n": "lutron.custom.plugin.lutronEngravePlugin.lutronEngravePlugin.i18n.i18n",
+            "productionProcessEnabled": true,
+           "productionProcessTitle": "lutronEngravePlugin",
+			"supportedPodTypes": ["WORK_CENTER","OPERATION","ORDER"]
+		}   
+	]
+}
