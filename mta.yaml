@@ -13,7 +13,7 @@ modules:
     httpHeaders:
        - X-Frame-Options: deny
     CORS: "[{\"uriPattern\": \"^/lutronEngravePlugin/(.*)$\",\"allowedOrigin\": [
-           {\"host\": \"yourhost.execution.eu20.dmc.cloud.sap\",\"protocol\": \"https\"}],
+           {\"host\": \"lutron-dm-qa-hsy95hg3.execution.us20-quality.web.dmc.cloud.sap\",\"protocol\": \"https\"}],
            \"allowedMethods\": [\"GET\",\"OPTIONS\"],
            \"allowedHeaders\":[\"Origin\", \"Accept\",\"X-Requested-With\",\"Content-Type\",
            \"Access-Control-Request-Method\",\"Access-Control-Request-Headers\",\"Authorization\",
@@ -21,10 +21,12 @@ modules:
            \"exposeHeaders\": [\"Accept\",\"Authorization\",\"X-Requested-With\",\"X-Sap-Cid\",
            \"Access-Control-Allow-Origin\",\"Access-Control-Allow-Credentials\",\"X-Csrf-Token\",
            \"Content-Type\",\"x-dme-industry-type\",\"x-dme-plant\",\"x-features\"]}]"
-   #build-parameters:
-      #builder: grunt
+   build-parameters:
+      supported-platforms: [CF]
+      
    requires:
     - name: uaa_indicator_suite
+    - name: dest_indicator_suite
 
 resources:
  - name: uaa_indicator_suite
